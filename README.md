@@ -10,10 +10,6 @@ py -3.12 -m venv .venv
 .\.venv\Scripts\python.exe -m streamlit run app.py
 ```
 
-## Deploy
-
-Create a GitHub repository and commit the contents of this folder, including `model_artifacts/`. In https://share.streamlit.io/ connect GitHub, choose your repository, branch `main`, and entry point `app.py`. In Advanced settings choose Python 3.12. Deploy. Public repositories/apps should be used only if you have permission to share the artifacts. Verify the app link in a private browser window.
-
 ## Assessment modes
 
 - Predict: trained Random Forest using six original features and frozen historical training summaries.
