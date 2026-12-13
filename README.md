@@ -1,6 +1,6 @@
 # Indonesia Disaster Severity Assessment
 
-Single-page Streamlit academic prototype for the V4 data mining project. Includes the supplied fitted Random Forest (Experiment D), historical lookup and locations. No training or API keys needed.
+Single-page Streamlit academic prototype for the data mining project. Includes the supplied fitted Random Forest (Experiment D), historical lookup and locations. No training or API keys needed.
 
 ## Local setup (Python 3.12 recommended)
 
