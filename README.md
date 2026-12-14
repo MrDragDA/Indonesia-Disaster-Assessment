@@ -17,3 +17,12 @@ py -3.12 -m venv .venv
 - Compare: display both outputs separately. Actual impacts never enter the classifier.
 
 The historical cutoff is May 19, 2024. The app is an educational prototype, not an emergency warning or operational decision system. Scores are uncalibrated. Do not load untrusted joblib files. Scikit-learn is pinned to the exported training version (1.7.2); other dependency pins are compatible targets, not verified training versions.
+
+## Research Notebook
+
+The complete data mining methodology, preprocessing,
+exploratory data analysis, model training, and
+experimental evaluation are available in the V4
+research notebook.
+
+[View V4 Research Notebook](notebooks/Disaster_Data_Mining_V4.ipynb)
