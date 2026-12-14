@@ -22,7 +22,7 @@ The historical cutoff is May 19, 2024. The app is an educational prototype, not 
 
 The complete data mining methodology, preprocessing,
 exploratory data analysis, model training, and
-experimental evaluation are available in the V4
+experimental evaluation are available in the
 research notebook.
 
-[View V4 Research Notebook](notebooks/Disaster_Data_Mining_V4.ipynb)
+[View Research Notebook](notebooks/Disaster_Data_Mining.ipynb)
